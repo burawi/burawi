@@ -1,41 +1,31 @@
-### Hello Hello 👋
-![](https://visitor-badge.laobi.icu/badge?page_id=burawi)
-[![Github](https://img.shields.io/github/followers/burawi?label=Follow&style=social)](https://github.com/burawi)
+# Burawi Ben Ammar
 
-[![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/burawi-ben-ammar/) [![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white)](https://gitlab.com/burawi.ba)
-[![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://burawi.medium.com/)
+I build software for daily operations and lead product and engineering teams. My work spans delivery systems, online classrooms and point-of-sale software.
 
-# Consult my resume in your CLI
-## Installation
-```
-npm i -g burawi
-```
-## Usage
-```
-burawi info
-```
-Consult the available commands:
-```
-burawi --help
-```
+[Website](https://burawi.github.io/) · [LinkedIn](https://www.linkedin.com/in/burawi-ben-ammar/)
 
-## Stats
+## Products and engineering
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=burawi&layout=compact&theme=tokyonight)](https://github.com/burawi)
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=burawi&show_icons=true&theme=tokyonight)
+- **Armada Delivery Solutions · Kuwait** — As Head of Engineering and later Head of Product & Technology, I led a team of 19 (13 developers, 4 product managers and 2 designers). Our team worked on merchant and driver apps and internal software for tracking orders.
+- **TakiAcademy · 2014–2018** — As technical co-founder, I built live classes, exams, payments and analytics. When I left, the platform had 60 instructors and 5,000 subscriptions.
+- **Majenna POS · Tildah** — I founded Tildah and was the primary developer of its point-of-sale system for retailers, cafés and restaurants, from product management to sales analytics.
+- **Wassala · Sousse, Tunisia** — I built three mobile apps, a web app and a backend for B2B delivery. For roughly one week in October 2026, Wassala handled **over 60 orders a day**.
+- **Think-it** — In 2022, I contributed to BMW GAIA-X Connectors as a senior frontend developer at Think-it. I then led the development team on Elona.
 
+**Which step slows your team down?** [Tell me on LinkedIn](https://www.linkedin.com/in/burawi-ben-ammar/). I can scope an operations product, build it or lead delivery.
 
-<!--
-**burawi/burawi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Personal projects
 
-Here are some ideas to get you started:
+![Munfasil letters, an olive branch with its Naban code, and Bonjour in Latin and Arabic scripts](projects.png)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [Munfasil](https://burawi.github.io/munfasil/) — Non-cursive Arabic typeface with one shape per letter. [Try the font](https://burawi.github.io/munfasil/specimen.html).
+- [Naban](https://burawi.github.io/naban/) — Eight-digit plant care notation. [Decode the olive label](https://burawi.github.io/naban/read/?code=44247174).
+- [Le Jamiade](https://burawi.github.io/Le-Jamiade/) — French transliteration into Arabic script. *Bonjour* becomes بوَنجور.
+
+## Developer tools
+
+[Tayr](https://github.com/burawi/tayr) is my Node.js ORM. [Hayya](https://github.com/burawi/hayya) tests HTTP requests against expected responses.
+
+My [CLI résumé](https://github.com/burawi/burawi-cli) runs with `npx burawi info`.
+
+[GitLab](https://gitlab.com/burawi.ba) · [Medium](https://burawi.medium.com/)
